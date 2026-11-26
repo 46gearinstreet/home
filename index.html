@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>46 Gearin Street — Upper Residence | Trenton, ON</title>
+  <meta name="description" content="Spacious, sun-filled 3-bedroom upper-level residence at 46 Gearin Street in Trenton, Ontario. Minutes from CFB Trenton, Trenton Memorial Hospital, and Hwy 401." />
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --fg: #111111;
+      --muted: #555555;
+      --accent: #E1251B;
+      --border: #111111;
+      --border-light: #D4D4D4;
+      --surface: #F7F7F7;
+      --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      border-radius: 0 !important;
+    }
+
+    html {
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--fg);
+      background-color: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px 96px;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      background-color: var(--surface);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Typography */
+    .label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .label-accent {
+      color: var(--accent);
+    }
+
+    h1 {
+      font-size: clamp(2.25rem, 5vw, 4.25rem);
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: clamp(1.5rem, 3vw, 2.35rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+    }
+
+    h3 {
+      font-size: 1.125rem;
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      max-width: 62ch;
+      color: var(--fg);
+    }
+
+    /* Swiss 12-Column Grid System */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 24px;
+    }
+
+    .section {
+      padding: 64px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Top Header Bar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      border-bottom: 2px solid var(--border);
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 0.875rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 64px;
+    }
+
+    .hero-left {
+      grid-column: span 7;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .hero-right {
+      grid-column: span 5;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-left: 1px solid var(--border-light);
+      padding-left: 24px;
+    }
+
+    .hero-sub {
+      font-size: 1.125rem;
+      line-height: 1.45;
+      color: var(--muted);
+      margin-top: 16px;
+    }
+
+    .hero-image-wrap {
+      margin-top: 40px;
+      border: 1px solid var(--border);
+    }
+
+    .hero-image-wrap img {
+      aspect-ratio: 16 / 9;
+    }
+
+    /* Buttons */
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 24px;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border: 1.5px solid var(--border);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: #111111;
+      border-color: #111111;
+    }
+
+    .btn-secondary {
+      background-color: #FFFFFF;
+      color: #111111;
+    }
+
+    .btn-secondary:hover {
+      background-color: #111111;
+      color: #FFFFFF;
+    }
+
+    /* Key Facts Table */
+    .fact-list {
+      border-top: 1px solid var(--border);
+    }
+
+    .fact-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border-light);
+      gap: 16px;
+    }
+
+    .fact-row:last-child {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .fact-key {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+
+    .fact-val {
+      font-size: 0.9375rem;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    /* Two-Column Section Header */
+    .sec-head {
+      grid-column: span 4;
+    }
+
+    .sec-body {
+      grid-column: span 8;
+    }
+
+    /* Interior Feature Grid */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid var(--border);
+      border-left: 1px solid var(--border);
+    }
+
+    .feature-item {
+      padding: 24px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .feature-item h3 {
+      margin-bottom: 8px;
+    }
+
+    .feature-item p {
+      font-size: 0.9375rem;
+      color: var(--muted);
+    }
+
+    /* 3x3 Photo Gallery Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .gallery-card {
+      border: 1px solid var(--border-light);
+    }
+
+    .gallery-card img {
+      aspect-ratio: 4 / 3;
+    }
+
+    .gallery-caption {
+      padding: 10px 12px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      border-top: 1px solid var(--border-light);
+      color: var(--muted);
+    }
+
+    /* Commute & Location Table */
+    .commute-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .commute-card {
+      padding-top: 16px;
+      border-top: 2px solid var(--border);
+    }
+
+    .commute-time {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+      margin: 4px 0 8px;
+    }
+
+    .commute-card p {
+      font-size: 0.9375rem;
+      color: var(--muted);
+    }
+
+    /* Lease Terms Grid */
+    .terms-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .term-block {
+      padding: 20px;
+      background-color: var(--surface);
+      border-left: 3px solid var(--border);
+    }
+
+    .term-block.accent-border {
+      border-left-color: var(--accent);
+    }
+
+    .term-block h3 {
+      margin-bottom: 6px;
+    }
+
+    .term-block p {
+      font-size: 0.9375rem;
+      color: var(--muted);
+    }
+
+    /* Application / Viewing Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 36px;
+    }
+
+    .step-box {
+      border-top: 2px solid var(--border);
+      padding-top: 16px;
+    }
+
+    .step-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .step-box h3 {
+      margin-bottom: 8px;
+    }
+
+    .step-box p {
+      font-size: 0.9375rem;
+      color: var(--muted);
+    }
+
+    .trust-note {
+      margin-top: 24px;
+      padding: 16px 20px;
+      border-left: 3px solid var(--accent);
+      background-color: var(--surface);
+      font-size: 0.875rem;
+      color: var(--muted);
+      max-width: 72ch;
+    }
+
+    /* Footer */
+    footer {
+      padding-top: 32px;
+      border-top: 2px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    footer strong {
+      color: var(--fg);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-left, .hero-right, .sec-head, .sec-body {
+        grid-column: span 12;
+      }
+
+      .hero-right {
+        border-left: none;
+        padding-left: 0;
+        padding-top: 24px;
+      }
+
+      .feature-grid, .commute-grid, .terms-grid, .steps-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">46 Gearin Street — Upper Residence</div>
+    <nav aria-label="Primary Navigation">
+      <a href="#home">Inside</a>
+      <a href="#photos">Photos</a>
+      <a href="#location">Location</a>
+      <a href="#terms">Lease Terms</a>
+      <a href="#viewing">Book a Viewing</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="grid">
+        <div class="hero-left">
+          <div>
+            <div class="label label-accent" style="margin-bottom: 14px;">Available December 15, 2026 · Trenton, Ontario</div>
+            <h1>Spacious, Sun-Filled 3-Bedroom Residence in Prime Trenton</h1>
+            <p class="hero-sub">
+              Bright main- and upper-level living in a quiet, established Quinte West neighbourhood—minutes from CFB Trenton, Trenton Memorial Hospital, and Hwy 401.
+            </p>
+          </div>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="https://l.singlekey.com/81da24e8" target="_blank" rel="noopener">Pre-Qualify Online</a>
+            <a class="btn btn-secondary" href="https://calendly.com/46gearinstreet/30min" target="_blank" rel="noopener">Schedule a Private Viewing</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="label" style="margin-bottom: 12px;">Residence Summary</div>
+          <div class="fact-list">
+            <div class="fact-row">
+              <span class="fact-key">Monthly Rent</span>
+              <span class="fact-val">$2,100 / month</span>
+            </div>
+            <div class="fact-row">
+              <span class="fact-key">Layout</span>
+              <span class="fact-val">3 Bedrooms · 1 Full Bath</span>
+            </div>
+            <div class="fact-row">
+              <span class="fact-key">Living Space</span>
+              <span class="fact-val">1,100+ Sq. Ft. (Upper 2 Levels)</span>
+            </div>
+            <div class="fact-row">
+              <span class="fact-key">Utilities</span>
+              <span class="fact-val">60% Share (Hydro, Gas, Water)</span>
+            </div>
+            <div class="fact-row">
+              <span class="fact-key">Laundry</span>
+              <span class="fact-val">Dedicated In-Unit Washer &amp; Dryer</span>
+            </div>
+            <div class="fact-row">
+              <span class="fact-key">Parking</span>
+              <span class="fact-val">Private Driveway &amp; Carport</span>
+            </div>
+            <div class="fact-row">
+              <span class="fact-key">Climate Control</span>
+              <span class="fact-val">Central A/C &amp; Forced-Air Gas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <img src="images/hero.jpg" alt="Exterior front view of 46 Gearin Street in Trenton, Ontario" />
+      </div>
+    </section>
+
+    <!-- Lifestyle & Overview -->
+    <section class="section">
+      <div class="grid">
+        <div class="sec-head">
+          <div class="label" style="margin-bottom: 10px;">The Home</div>
+          <h2>Designed for Comfortable, Everyday Living</h2>
+        </div>
+        <div class="sec-body">
+          <p style="font-size: 1.125rem; margin-bottom: 18px;">
+            Welcome home to the upper two levels of <strong>46 Gearin Street</strong>—a bright, well-maintained 3-level backsplit situated on a quiet, tree-lined residential street in Trenton. Unlike cramped apartment complexes or noisy multi-unit buildings, this residence offers true house-style living with generous room proportions, abundant natural light, and clear separation from the lower-level suite.
+          </p>
+          <p style="color: var(--muted);">
+            Whether you are relocating to Quinte West on a multi-year posting or looking to settle into a peaceful family neighbourhood, this home delivers reliability, comfort, and effortless access to everything Trenton has to offer.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inside Your Home -->
+    <section id="home" class="section">
+      <div class="grid">
+        <div class="sec-head">
+          <div class="label" style="margin-bottom: 10px;">Layout &amp; Features</div>
+          <h2>Inside Your Home</h2>
+        </div>
+        <div class="sec-body">
+          <div class="feature-grid">
+            <div class="feature-item">
+              <h3>Sun-Drenched Living &amp; Dining</h3>
+              <p>An open, bright main-level living room flows seamlessly into a dedicated dining area—ideal for family dinners, hosting guests, or setting up a quiet reading nook.</p>
+            </div>
+            <div class="feature-item">
+              <h3>Full-Sized Functional Kitchen</h3>
+              <p>Equipped with full-size refrigerator and stove, ample cabinetry, and generous counter space designed for daily home cooking.</p>
+            </div>
+            <div class="feature-item">
+              <h3>Three Private Upper Bedrooms</h3>
+              <p>Positioned on their own quiet upper level away from the main living area, with natural light and closet storage—easily fitting a primary suite, children’s rooms, or a dedicated home office.</p>
+            </div>
+            <div class="feature-item">
+              <h3>Clean Full Bathroom &amp; In-Unit Laundry</h3>
+              <p>Updated full bathroom conveniently located on the bedroom level, paired with your own dedicated in-unit washer and dryer—no sharing or coin machines.</p>
+            </div>
+            <div class="feature-item">
+              <h3>Year-Round Climate Control</h3>
+              <p>High-efficiency forced-air natural gas heating and central air conditioning keep indoor temperatures comfortable through every Ontario season.</p>
+            </div>
+            <div class="feature-item">
+              <h3>Private Parking &amp; Fenced Yard</h3>
+              <p>Includes dedicated driveway and carport parking for multiple vehicles on a 52' × 100' lot with a durable metal roof and access to a shared fenced backyard.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery (3x3 Grid) -->
+    <section id="photos" class="section">
+      <div class="grid" style="margin-bottom: 32px;">
+        <div class="sec-head">
+          <div class="label" style="margin-bottom: 10px;">Gallery</div>
+          <h2>Photo Walkthrough</h2>
+        </div>
+        <div class="sec-body">
+          <p style="color: var(--muted);">
+            Explore the main-level living areas, kitchen, three upper bedrooms, full bathroom, exterior curb appeal, and fenced backyard.
+          </p>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <img src="images/01-exterior.jpg" alt="Front exterior and driveway of 46 Gearin Street" loading="lazy" />
+          <figcaption class="gallery-caption">Exterior &amp; Driveway</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="images/02-living.jpg" alt="Main-level living room with large windows" loading="lazy" />
+          <figcaption class="gallery-caption">Main Living Room</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="images/03-dining.jpg" alt="Dedicated dining
