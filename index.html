@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>46 Gearin Street — Upper Residence | Trenton, ON</title>
-  <meta name="description" content="Spacious, sun-filled 3-bedroom upper-level residence at 46 Gearin Street in Trenton, Ontario. Minutes from CFB Trenton, Trenton Memorial Hospital, and Hwy 401." />
+  <title>46 Gearin Street — 3-Bedroom Residence | Trenton, ON</title>
+  <meta name="description" content="Spacious, sun-filled 3-bedroom residence in a quiet, family-friendly Trenton neighbourhood—minutes from CFB Trenton, Trenton Memorial Hospital, and Hwy 401." />
   <style>
     :root {
       --bg: #FFFFFF;
@@ -280,6 +280,48 @@
       color: var(--muted);
     }
 
+    /* Room Dimensions Grid */
+    .dims-list {
+      margin-top: 28px;
+      border-top: 2px solid var(--border);
+    }
+
+    .dims-header {
+      padding: 14px 0 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .dims-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-left: 1px solid var(--border-light);
+    }
+
+    .dim-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 12px 16px;
+      border-right: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+      gap: 12px;
+    }
+
+    .dim-room {
+      font-size: 0.9375rem;
+      font-weight: 600;
+    }
+
+    .dim-size {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
     /* 3x3 Photo Gallery Grid */
     .gallery-grid {
       display: grid;
@@ -387,8 +429,25 @@
       color: var(--muted);
     }
 
-    .trust-note {
+    .peace-of-mind {
       margin-top: 24px;
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+      background-color: #FFFFFF;
+      max-width: 72ch;
+    }
+
+    .peace-of-mind h3 {
+      margin-bottom: 6px;
+    }
+
+    .peace-of-mind p {
+      font-size: 0.9375rem;
+      color: var(--muted);
+    }
+
+    .trust-note {
+      margin-top: 16px;
       padding: 16px 20px;
       border-left: 3px solid var(--accent);
       background-color: var(--surface);
@@ -426,7 +485,7 @@
         padding-top: 24px;
       }
 
-      .feature-grid, .commute-grid, .terms-grid, .steps-grid {
+      .feature-grid, .dims-grid, .commute-grid, .terms-grid, .steps-grid {
         grid-template-columns: 1fr;
       }
 
@@ -450,13 +509,13 @@
 <body>
 
   <header>
-    <div class="brand">46 Gearin Street — Upper Residence</div>
+    <div class="brand">46 Gearin Street — 3-Bedroom Residence</div>
     <nav aria-label="Primary Navigation">
       <a href="#home">Inside</a>
       <a href="#photos">Photos</a>
       <a href="#location">Location</a>
       <a href="#terms">Lease Terms</a>
-      <a href="#viewing">Book a Viewing</a>
+      <a href="#viewing">Schedule Viewing</a>
     </nav>
   </header>
 
@@ -469,293 +528,9 @@
             <div class="label label-accent" style="margin-bottom: 14px;">Available December 15, 2026 · Trenton, Ontario</div>
             <h1>Spacious, Sun-Filled 3-Bedroom Residence in Prime Trenton</h1>
             <p class="hero-sub">
-              Bright main- and upper-level living in a quiet, established Quinte West neighbourhood—minutes from CFB Trenton, Trenton Memorial Hospital, and Hwy 401.
+              Bright, family-friendly living on a quiet street in Quinte West—minutes from CFB Trenton, Trenton Memorial Hospital, and Hwy 401.
             </p>
           </div>
           <div class="cta-group">
             <a class="btn btn-primary" href="https://l.singlekey.com/81da24e8" target="_blank" rel="noopener">Pre-Qualify Online</a>
-            <a class="btn btn-secondary" href="https://calendly.com/46gearinstreet/30min" target="_blank" rel="noopener">Schedule a Private Viewing</a>
-          </div>
-        </div>
-
-        <div class="hero-right">
-          <div class="label" style="margin-bottom: 12px;">Residence Summary</div>
-          <div class="fact-list">
-            <div class="fact-row">
-              <span class="fact-key">Monthly Rent</span>
-              <span class="fact-val">$2,400 / month</span>
-            </div>
-            <div class="fact-row">
-              <span class="fact-key">Layout</span>
-              <span class="fact-val">3 Bedrooms · 1 Full Bath</span>
-            </div>
-            <div class="fact-row">
-              <span class="fact-key">Living Space</span>
-              <span class="fact-val">1,100+ Sq. Ft. (Upper 2 Levels)</span>
-            </div>
-            <div class="fact-row">
-              <span class="fact-key">Utilities</span>
-              <span class="fact-val">2/3 Share (Hydro, Gas, Water)</span>
-            </div>
-            <div class="fact-row">
-              <span class="fact-key">Laundry</span>
-              <span class="fact-val">Dedicated In-Unit Washer &amp; Dryer</span>
-            </div>
-            <div class="fact-row">
-              <span class="fact-key">Parking</span>
-              <span class="fact-val">Private Driveway &amp; Carport</span>
-            </div>
-            <div class="fact-row">
-              <span class="fact-key">Climate Control</span>
-              <span class="fact-val">Central A/C &amp; Forced-Air Gas</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-image-wrap">
-        <img src="images/hero.jpg" alt="Exterior front view of 46 Gearin Street in Trenton, Ontario" />
-      </div>
-    </section>
-
-    <!-- Lifestyle & Overview -->
-    <section class="section">
-      <div class="grid">
-        <div class="sec-head">
-          <div class="label" style="margin-bottom: 10px;">The Home</div>
-          <h2>Designed for Comfortable, Everyday Living</h2>
-        </div>
-        <div class="sec-body">
-          <p style="font-size: 1.125rem; margin-bottom: 18px;">
-            Welcome home to the upper two levels of <strong>46 Gearin Street</strong>—a bright, well-maintained 3-level backsplit situated on a quiet, tree-lined residential street in Trenton. Unlike cramped apartment complexes or noisy multi-unit buildings, this residence offers true house-style living with generous room proportions, abundant natural light, and clear separation from the lower-level suite.
-          </p>
-          <p style="color: var(--muted);">
-            Whether you are relocating to Quinte West on a multi-year posting or looking to settle into a peaceful family neighbourhood, this home delivers reliability, comfort, and effortless access to everything Trenton has to offer.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Inside Your Home -->
-    <section id="home" class="section">
-      <div class="grid">
-        <div class="sec-head">
-          <div class="label" style="margin-bottom: 10px;">Layout &amp; Features</div>
-          <h2>Inside Your Home</h2>
-        </div>
-        <div class="sec-body">
-          <div class="feature-grid">
-            <div class="feature-item">
-              <h3>Sun-Drenched Living &amp; Dining</h3>
-              <p>An open, bright main-level living room flows seamlessly into a dedicated dining area—ideal for family dinners, hosting guests, or setting up a quiet reading nook.</p>
-            </div>
-            <div class="feature-item">
-              <h3>Full-Sized Functional Kitchen</h3>
-              <p>Equipped with full-size refrigerator and stove, ample cabinetry, and generous counter space designed for daily home cooking.</p>
-            </div>
-            <div class="feature-item">
-              <h3>Three Bedrooms</h3>
-              <p>Positioned on their own quiet upper level away from the main living area, with natural light and closet storage—easily fitting a primary suite, children’s rooms, or a dedicated home office.</p>
-            </div>
-            <div class="feature-item">
-              <h3>Clean Full Bathroom &amp; In-Unit Laundry</h3>
-              <p>Updated full bathroom conveniently located on the bedroom level, paired with your own dedicated in-unit washer and dryer—no sharing or coin machines.</p>
-            </div>
-            <div class="feature-item">
-              <h3>Year-Round Climate Control</h3>
-              <p>High-efficiency forced-air natural gas heating and central air conditioning keep indoor temperatures comfortable through every Ontario season.</p>
-            </div>
-            <div class="feature-item">
-              <h3>Private Parking &amp; Fenced Yard</h3>
-              <p>Includes dedicated driveway and carport parking for multiple vehicles on a 52' × 100' lot with a durable metal roof and access to a shared fenced backyard.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Photo Gallery (3x3 Grid) -->
-    <section id="photos" class="section">
-      <div class="grid" style="margin-bottom: 32px;">
-        <div class="sec-head">
-          <div class="label" style="margin-bottom: 10px;">Gallery</div>
-          <h2>Photo Walkthrough</h2>
-        </div>
-        <div class="sec-body">
-          <p style="color: var(--muted);">
-            Explore the main-level living areas, kitchen, three upper bedrooms, full bathroom, exterior curb appeal, and fenced backyard.
-          </p>
-        </div>
-      </div>
-
-      <div class="gallery-grid">
-        <figure class="gallery-card">
-          <img src="images/01-exterior.jpg" alt="Front exterior and driveway of 46 Gearin Street" loading="lazy" />
-          <figcaption class="gallery-caption">Exterior &amp; Driveway</figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <img src="images/02-living.jpg" alt="Main-level living room with large windows" loading="lazy" />
-          <figcaption class="gallery-caption">Main Living Room</figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <img src="images/03-dining.jpg" alt="Dedicated dining area off the main living room" loading="lazy" />
-          <figcaption class="gallery-caption">Dining Area</figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <img src="images/04-kitchen.jpg" alt="Kitchen with full-size appliances and cabinetry" loading="lazy" />
-          <figcaption class="gallery-caption">Kitchen</figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <img src="images/05-bedroom1.jpg" alt="Primary bedroom on the upper level" loading="lazy" />
-          <figcaption class="gallery-caption">Primary Bedroom</figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <img src="images/06-bedroom2.jpg" alt="Second upper-level bedroom" loading="lazy" />
-          <figcaption class="gallery-caption">Second Bedroom</figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <img src="images/07-bedroom3.jpg" alt="Third upper-level bedroom or home office" loading="lazy" />
-          <figcaption class="gallery-caption">Third Bedroom / Office</figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <img src="images/08-bathroom.jpg" alt="Full bathroom on the upper bedroom level" loading="lazy" />
-          <figcaption class="gallery-caption">Full Bathroom</figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <img src="images/09-backyard.jpg" alt="Fenced backyard at 46 Gearin Street" loading="lazy" />
-          <figcaption class="gallery-caption">Fenced Backyard</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- Location & Commute -->
-    <section id="location" class="section">
-      <div class="grid">
-        <div class="sec-head">
-          <div class="label" style="margin-bottom: 10px;">Neighbourhood</div>
-          <h2>Minutes from Base, Hospital &amp; Waterfront Trails</h2>
-        </div>
-        <div class="sec-body">
-          <div class="commute-grid">
-            <div class="commute-card">
-              <div class="label">CFB Trenton (8 Wing)</div>
-              <div class="commute-time">5–7 Min</div>
-              <p>Quick, straightforward commute for Canadian Armed Forces personnel and defense staff.</p>
-            </div>
-            <div class="commute-card">
-              <div class="label">Trenton Memorial Hospital</div>
-              <div class="commute-time">&lt; 5 Min</div>
-              <p>Minutes away for healthcare professionals, nurses, and hospital support teams.</p>
-            </div>
-            <div class="commute-card">
-              <div class="label">Highway 401 Access</div>
-              <div class="commute-time">~ 5 Min</div>
-              <p>Direct regional connection for commuters heading toward Belleville, Brighton, or Cobourg.</p>
-            </div>
-            <div class="commute-card">
-              <div class="label">Schools, Shops &amp; Trails</div>
-              <div class="commute-time">3–6 Min</div>
-              <p>Close to downtown Trenton groceries, local schools, parks, and the Trent River waterfront trails.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Lease Terms -->
-    <section id="terms" class="section">
-      <div class="grid">
-        <div class="sec-head">
-          <div class="label" style="margin-bottom: 10px;">Leasing Details</div>
-          <h2>Straightforward Terms &amp; Responsive Care</h2>
-          <p style="color: var(--muted); margin-top: 14px; font-size: 0.9375rem;">
-            We are attentive, hands-on landlords looking for respectful, long-term residents who will enjoy and care for this home as their own.
-          </p>
-        </div>
-        <div class="sec-body">
-          <div class="terms-grid">
-            <div class="term-block accent-border">
-              <h3>Rent &amp; Lease Term</h3>
-              <p><strong>$2,400 / month</strong> on a standard 12-month Ontario Residential Tenancy Agreement. Long-term renewals are warmly welcomed.</p>
-            </div>
-            <div class="term-block">
-              <h3>Utilities (2/3 Share)</h3>
-              <p>Upper-level residents pay a straightforward <strong>2/3 share</strong> of monthly hydro, gas, and water bills.</p>
-            </div>
-            <div class="term-block">
-              <h3>Dedicated In-Unit Laundry</h3>
-              <p>Includes your own private washer and dryer exclusively for the upper residence.</p>
-            </div>
-            <div class="term-block">
-              <h3>Shared Fenced Backyard</h3>
-              <p>Enjoy access to the spacious, fully fenced backyard alongside private driveway and carport parking.</p>
-            </div>
-            <div class="term-block">
-              <h3>Quiet Unit Separation</h3>
-              <p>Clear separation from the self-contained lower-level suite ensures privacy and peaceful enjoyment for both households.</p>
-            </div>
-            <div class="term-block">
-              <h3>Smoke-Free Environment</h3>
-              <p>Strictly non-smoking indoors to preserve clean air quality and a healthy home for everyone.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Pre-Qualify & Book a Viewing -->
-    <section id="viewing" class="section">
-      <div class="grid">
-        <div class="sec-head">
-          <div class="label label-accent" style="margin-bottom: 10px;">Next Steps</div>
-          <h2>Schedule Your Private Tour</h2>
-        </div>
-        <div class="sec-body">
-          <p style="font-size: 1.0625rem; margin-bottom: 32px;">
-            Interested in making 46 Gearin Street your next home? Complete a quick two-minute pre-screen online and pick a private viewing slot that works for your schedule.
-          </p>
-
-          <div class="steps-grid">
-            <div class="step-box">
-              <div class="step-tag">First</div>
-              <h3>Quick Pre-Screen</h3>
-              <p>Share your target move-in date, household size, and employment details via our secure SingleKey link.</p>
-            </div>
-            <div class="step-box">
-              <div class="step-tag">Second</div>
-              <h3>Private Walkthrough</h3>
-              <p>Select an in-person tour window (or request a live video walkthrough if relocating from out of town).</p>
-            </div>
-            <div class="step-box">
-              <div class="step-tag">Third</div>
-              <h3>Formal Application</h3>
-              <p>If you love the home, submit your formal application for standard verification and Ontario eLease signing.</p>
-            </div>
-          </div>
-
-          <div class="cta-group">
-            <a class="btn btn-primary" href="https://l.singlekey.com/05383d0b" target="_blank" rel="noopener">Start 2-Minute Pre-Screen</a>
-            <a class="btn btn-secondary" href="https://calendly.com/46gearinstreet/30min" target="_blank" rel="noopener">Choose a Viewing Time</a>
-            <a class="btn btn-secondary" href="mailto:46gearinstreet@gmail.com?subject=Viewing%20Inquiry%20%E2%80%94%2046%20Gearin%20St%20Upper">Email Questions</a>
-          </div>
-
-          <div class="trust-note">
-            Standard verification—including credit check, proof of income or military posting message, and landlord references—is only requested if you choose to submit a formal rental application after viewing the home.
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div>
-      <strong>46 Gearin Street — Upper Residence</strong><br />
-      Trenton (Quinte West), Ontario
-    </div>
-    <div>
-      Direct Inquiries: <a href="mailto:46gearinstreet@gmail.com" style="text-decoration: underline;">46gearinstreet@gmail.com</a>
-    </div>
-  </footer>
-
-</body>
-</html>
+            <a class="btn btn-secondary" href="mailto:46gearinstreet@gmail.com?subject=Viewing%20Request%20%E2%80%94%2046%20Gearin%20Street&body=Hi%2C%20I%27d%20like%20to%20schedule%20a%20viewing%20for%2046%20Gearin%20Street.%0A%0AName%3A%20%0APreferred%20Days%2FTimes%3A%20%0ATarget%20Move
