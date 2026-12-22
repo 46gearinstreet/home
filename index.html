@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>46 Gearin Street — 3-Bedroom Residence | Trenton, ON</title>
-  <meta name="description" content="Spacious, sun-filled 3-bedroom residence in a quiet, family-friendly Trenton neighbourhood—minutes from CFB Trenton, Trenton Memorial Hospital, and Hwy 401." />
+  <meta name="description" content="Spacious, sun-filled 3-bedroom residence in a quiet, family-friendly Trenton neighbourhood—minutes from CFB Trenton, Trenton Memorial Hospital, and Hwy 401. $2,150/mo + 2/3 utilities." />
   <style>
     :root {
       --bg: #FFFFFF;
@@ -30,13 +30,14 @@
       line-height: 1.5;
       color: var(--fg);
       background-color: var(--bg);
+      scroll-behavior: smooth;
       -webkit-font-smoothing: antialiased;
     }
 
     body {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 0 24px 96px;
+      padding: 0 24px 112px;
     }
 
     img {
@@ -66,9 +67,9 @@
     }
 
     h1 {
-      font-size: clamp(2.25rem, 5vw, 4.25rem);
+      font-size: clamp(2.15rem, 4.8vw, 4rem);
       font-weight: 700;
-      line-height: 1.04;
+      line-height: 1.05;
       letter-spacing: -0.03em;
     }
 
@@ -87,7 +88,7 @@
     }
 
     p {
-      max-width: 62ch;
+      max-width: 64ch;
       color: var(--fg);
     }
 
@@ -123,7 +124,7 @@
 
     nav {
       display: flex;
-      gap: 24px;
+      gap: 20px;
       flex-wrap: wrap;
     }
 
@@ -140,7 +141,7 @@
 
     /* Hero */
     .hero {
-      padding: 56px 0 64px;
+      padding: 48px 0 64px;
     }
 
     .hero-left {
@@ -148,7 +149,7 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 32px;
+      gap: 28px;
     }
 
     .hero-right {
@@ -165,6 +166,29 @@
       line-height: 1.45;
       color: var(--muted);
       margin-top: 16px;
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .pill {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 6px 10px;
+      background-color: var(--surface);
+      border: 1px solid var(--border-light);
+    }
+
+    .hero-microcopy {
+      font-size: 0.8125rem;
+      color: var(--muted);
+      margin-top: 10px;
     }
 
     .hero-image-wrap {
@@ -185,7 +209,7 @@
 
     .btn {
       display: inline-block;
-      padding: 15px 24px;
+      padding: 15px 22px;
       font-size: 0.8125rem;
       font-weight: 700;
       letter-spacing: 0.06em;
@@ -225,7 +249,7 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      padding: 14px 0;
+      padding: 13px 0;
       border-bottom: 1px solid var(--border-light);
       gap: 16px;
     }
@@ -322,7 +346,7 @@
       white-space: nowrap;
     }
 
-    /* 3x3 Photo Gallery Grid */
+    /* Photo Gallery Grid */
     .gallery-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -331,6 +355,7 @@
 
     .gallery-card {
       border: 1px solid var(--border-light);
+      background-color: #FFFFFF;
     }
 
     .gallery-card img {
@@ -398,12 +423,55 @@
       color: var(--muted);
     }
 
+    /* FAQ Accordion (Addresses Common Tenant Questions) */
+    .faq-list {
+      border-top: 2px solid var(--border);
+    }
+
+    details.faq-item {
+      border-bottom: 1px solid var(--border-light);
+      padding: 18px 0;
+    }
+
+    details.faq-item summary {
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    details.faq-item[open] summary::after {
+      content: "−";
+    }
+
+    details.faq-item p {
+      margin-top: 12px;
+      font-size: 0.9375rem;
+      color: var(--muted);
+    }
+
     /* Application / Viewing Steps */
     .steps-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 24px;
-      margin-bottom: 36px;
+      margin-bottom: 32px;
     }
 
     .step-box {
@@ -429,31 +497,86 @@
       color: var(--muted);
     }
 
-    .peace-of-mind {
-      margin-top: 24px;
-      padding: 18px 20px;
+    .checklist-card {
+      margin-top: 28px;
+      padding: 22px 24px;
       border: 1px solid var(--border);
-      background-color: #FFFFFF;
+      background-color: var(--surface);
       max-width: 72ch;
     }
 
-    .peace-of-mind h3 {
-      margin-bottom: 6px;
+    .checklist-card h3 {
+      margin-bottom: 8px;
     }
 
-    .peace-of-mind p {
+    .checklist-card ul {
+      margin: 12px 0 16px 20px;
+      color: var(--fg);
       font-size: 0.9375rem;
-      color: var(--muted);
+    }
+
+    .checklist-card li {
+      margin-bottom: 4px;
     }
 
     .trust-note {
       margin-top: 16px;
       padding: 16px 20px;
       border-left: 3px solid var(--accent);
-      background-color: var(--surface);
+      background-color: #FFFFFF;
+      border-top: 1px solid var(--border-light);
+      border-right: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
       font-size: 0.875rem;
       color: var(--muted);
       max-width: 72ch;
+    }
+
+    /* Sticky Bottom Lead Bar */
+    .sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background-color: #111111;
+      color: #FFFFFF;
+      border-top: 2px solid var(--accent);
+      z-index: 100;
+    }
+
+    .sticky-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .sticky-meta {
+      font-size: 0.875rem;
+      font-weight: 700;
+    }
+
+    .sticky-meta span {
+      color: #CCCCCC;
+      font-weight: 400;
+    }
+
+    .sticky-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .sticky-actions .btn {
+      padding: 10px 16px;
+      font-size: 0.75rem;
+    }
+
+    .sticky-actions .btn-secondary {
+      border-color: #FFFFFF;
     }
 
     /* Footer */
@@ -499,8 +622,21 @@
         grid-template-columns: 1fr;
       }
 
-      .btn {
+      .cta-group .btn {
         width: 100%;
+        text-align: center;
+      }
+
+      .sticky-meta {
+        display: none;
+      }
+
+      .sticky-actions {
+        width: 100%;
+      }
+
+      .sticky-actions .btn {
+        flex: 1;
         text-align: center;
       }
     }
@@ -515,7 +651,8 @@
       <a href="#photos">Photos</a>
       <a href="#location">Location</a>
       <a href="#terms">Lease Terms</a>
-      <a href="#viewing">Schedule Viewing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#viewing">Book Viewing</a>
     </nav>
   </header>
 
@@ -525,14 +662,29 @@
       <div class="grid">
         <div class="hero-left">
           <div>
-            <div class="label label-accent" style="margin-bottom: 14px;">Available from January 1st, 2027 · Trenton, Ontario</div>
+            <div class="label label-accent" style="margin-bottom: 14px;">Available January 1st, 2027 · Trenton, Ontario</div>
             <h1>Spacious, Sun-Filled 3-Bedroom Residence in Prime Trenton</h1>
             <p class="hero-sub">
-              Bright, family-friendly living on a quiet street in Quinte West—minutes from CFB Trenton, Trenton Memorial Hospital, and Hwy 401.
+              Bright, family-friendly living on a quiet residential street in Quinte West—minutes from CFB Trenton, Trenton Memorial Hospital, and Hwy 401.
             </p>
+            <div class="hero-highlights">
+              <span class="pill">3 Bed · 1 Full Bath</span>
+              <span class="pill">Private In-Unit Laundry</span>
+              <span class="pill">Carport + Driveway</span>
+              <span class="pill">Central A/C</span>
+              <span class="pill">5 Min to CFB Trenton</span>
+            </div>
           </div>
-          <div class="cta-group">
-           <a class="btn btn-secondary" href="mailto:46gearinstreet@gmail.com?subject=Viewing%20Request%20%E2%80%94%2046%20Gearin%20Street&body=Hi%2C%20I%27d%20like%20to%20schedule%20a%20viewing%20for%2046%20Gearin%20Street.%0A%0AName%3A%20%0APreferred%20Days%2FTimes%3A%20%0ATarget%20Move-In%20Date%3A%20">Email to Schedule a Viewing</a>
+
+          <div>
+            <div class="cta-group">
+              <a class="btn btn-primary" href="https://l.singlekey.com/81da24e8" target="_blank" rel="noopener">Start 2-Min Pre-Screen</a>
+              <a class="btn btn-secondary" href="https://calendly.com/46gearinstreet/30min" target="_blank" rel="noopener">Book a Viewing</a>
+              <a class="btn btn-secondary" href="mailto:46gearinstreet@gmail.com?subject=Viewing%20Request%20%E2%80%94%2046%20Gearin%20Street&body=Hi%2C%20I%27d%20like%20to%20schedule%20a%20viewing%20for%2046%20Gearin%20Street.%0A%0A1.%20Full%20Name(s)%3A%20%0A2.%20Target%20Move-In%20Date%3A%20%0A3.%20Number%20of%20Occupants%20%26%20Any%20Pets%3A%20%0A4.%20Employer%20%2F%20Posting%20Status%3A%20%0A5.%20Preferred%20Viewing%20Days%2FTimes%20(In-Person%20or%20Video)%3A%20">Email Us</a>
+            </div>
+            <p class="hero-microcopy">
+              Free pre-screen · No SIN, credit check, or sensitive documents needed to tour.
+            </p>
           </div>
         </div>
 
@@ -553,7 +705,7 @@
             </div>
             <div class="fact-row">
               <span class="fact-key">Utilities</span>
-              <span class="fact-val">2/3 of Utilities (Hydro, Gas, Internet, Water)</span>
+              <span class="fact-val">2/3 Share (Hydro, Gas, Internet, Water)</span>
             </div>
             <div class="fact-row">
               <span class="fact-key">Laundry</span>
@@ -561,7 +713,7 @@
             </div>
             <div class="fact-row">
               <span class="fact-key">Parking</span>
-              <span class="fact-val">Private Driveway &amp; Carport</span>
+              <span class="fact-val">Private Driveway &amp; Covered Carport</span>
             </div>
             <div class="fact-row">
               <span class="fact-key">Climate Control</span>
@@ -572,7 +724,7 @@
       </div>
 
       <div class="hero-image-wrap">
-        <img src="images/hero.jpg" alt="Exterior front view of 46 Gearin Street in Trenton, Ontario" />
+        <img src="images/01-exterior-carport.jpg" alt="Exterior front view and covered carport at 46 Gearin Street in Trenton, Ontario" />
       </div>
     </section>
 
@@ -588,7 +740,7 @@
             Welcome home to <strong>46 Gearin Street</strong>—a bright, well-maintained 3-bedroom residence in a quiet, family-friendly residential neighbourhood in Trenton. With generous room proportions, abundant natural light, and a separate basement rented out independently, it offers comfortable house-style living with clear day-to-day privacy.
           </p>
           <p style="color: var(--muted);">
-            Whether you are relocating to Quinte West on a multi-year posting or settling into a calm, family-oriented community, this home delivers reliability, comfort, and easy access to everything Trenton has to offer.
+            Whether you are relocating to Quinte West on a multi-year CFB Trenton posting, working at Trenton Memorial Hospital, or settling into a calm, family-oriented community, this home delivers reliability, comfort, and easy access to everything Trenton has to offer.
           </p>
         </div>
       </div>
@@ -605,27 +757,27 @@
           <div class="feature-grid">
             <div class="feature-item">
               <h3>Sun-Drenched Living &amp; Dining</h3>
-              <p>An open, bright living room flows seamlessly into a dedicated dining area—ideal for family meals, hosting guests, or setting up a quiet reading space.</p>
+              <p>An open, bright living room with large picture windows flows seamlessly into a dedicated dining area—ideal for family meals, hosting guests, or setting up a quiet reading space.</p>
             </div>
             <div class="feature-item">
               <h3>Full-Sized Functional Kitchen</h3>
-              <p>Equipped with full-size refrigerator and stove, ample cabinetry, and generous counter space designed for daily home cooking.</p>
+              <p>Equipped with full-size refrigerator, electric range, built-in dishwasher, over-the-range microwave, ample white cabinetry, and generous counter space for daily cooking.</p>
             </div>
             <div class="feature-item">
               <h3>Three Well-Proportioned Bedrooms</h3>
-              <p>Three comfortable bedrooms with natural light and closet storage—easily fitting a primary suite, children’s rooms, or a dedicated home office.</p>
+              <p>Three comfortable bedrooms with natural light and full closets—easily fitting a primary suite, children’s rooms, or a dedicated remote-work office.</p>
             </div>
             <div class="feature-item">
               <h3>Clean Full Bathroom &amp; In-Unit Laundry</h3>
-              <p>Full bathroom paired with your own dedicated in-unit washer and dryer—no shared laundry rooms or coin machines.</p>
+              <p>Full bathroom with glass-enclosed shower and generous vanity storage, paired with your own dedicated in-unit washer and dryer—no shared laundry rooms.</p>
             </div>
             <div class="feature-item">
               <h3>Year-Round Climate Control</h3>
               <p>High-efficiency forced-air natural gas heating and central air conditioning keep indoor temperatures comfortable through every Ontario season.</p>
             </div>
             <div class="feature-item">
-              <h3>Private Parking &amp; Shared Fenced Yard</h3>
-              <p>Includes dedicated driveway and carport parking for multiple vehicles on a 52' × 100' lot with a durable metal roof and a fenced backyard shared with the basement’s occupants.</p>
+              <h3>Covered Carport &amp; Fenced Yard</h3>
+              <p>Includes dedicated driveway and covered carport parking (keep snow off your car in winter) on a 52' × 100' lot with a durable metal roof and a fenced backyard shared with the basement’s occupants.</p>
             </div>
           </div>
 
@@ -669,56 +821,96 @@
       </div>
     </section>
 
-    <!-- Photo Gallery (3x3 Grid) -->
+    <!-- Full Photo Walkthrough (All 19 Photos) -->
     <section id="photos" class="section">
       <div class="grid" style="margin-bottom: 32px;">
         <div class="sec-head">
           <div class="label" style="margin-bottom: 10px;">Gallery</div>
-          <h2>Photo Walkthrough</h2>
+          <h2>Complete Photo Walkthrough</h2>
         </div>
         <div class="sec-body">
           <p style="color: var(--muted);">
-            Explore the living and dining areas, kitchen, three bedrooms, full bathroom, exterior curb appeal, and shared fenced backyard.
+            Explore every room and exterior angle of 46 Gearin Street: covered carport, bright living and dining spaces, full appliance kitchen, all three bedrooms, full bathroom, and mature hedged backyard.
           </p>
         </div>
       </div>
 
       <div class="gallery-grid">
         <figure class="gallery-card">
-          <img src="images/01-exterior.jpg" alt="Front exterior and driveway of 46 Gearin Street" loading="lazy" />
-          <figcaption class="gallery-caption">Exterior &amp; Driveway</figcaption>
+          <img src="images/01-exterior-carport.jpg" alt="Front exterior, driveway, and covered carport at 46 Gearin Street" loading="lazy" />
+          <figcaption class="gallery-caption">Exterior &amp; Covered Carport</figcaption>
         </figure>
         <figure class="gallery-card">
-          <img src="images/02-living.jpg" alt="Living room with large windows" loading="lazy" />
+          <img src="images/02-exterior-front.jpg" alt="Front lawn, mature shade tree, and stone facade" loading="lazy" />
+          <figcaption class="gallery-caption">Front Curb Appeal &amp; Lawn</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="images/03-foyer-living.jpg" alt="Entry foyer looking into the sun-filled living and dining area" loading="lazy" />
+          <figcaption class="gallery-caption">Foyer &amp; Main Living Entry</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="images/04-living-room.jpg" alt="Spacious living room with dual front picture windows" loading="lazy" />
           <figcaption class="gallery-caption">Living Room (19.5 × 11.7 ft)</figcaption>
         </figure>
         <figure class="gallery-card">
-          <img src="images/03-dining.jpg" alt="Dedicated dining area off the living room" loading="lazy" />
+          <img src="images/05-living-room-angle.jpg" alt="Living room looking toward foyer feature shelving" loading="lazy" />
+          <figcaption class="gallery-caption">Living Room — Alternate View</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="images/06-dining-room.jpg" alt="Dedicated dining area with ceiling fan and large window" loading="lazy" />
           <figcaption class="gallery-caption">Dining Room (9.5 × 10.2 ft)</figcaption>
         </figure>
         <figure class="gallery-card">
-          <img src="images/04-kitchen.jpg" alt="Kitchen with full-size appliances and cabinetry" loading="lazy" />
+          <img src="images/07-dining-to-kitchen.jpg" alt="Open flow between dining area, living room, and kitchen" loading="lazy" />
+          <figcaption class="gallery-caption">Dining &amp; Kitchen Flow</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="images/08-kitchen.jpg" alt="Kitchen with full-size refrigerator, dishwasher, stove, and pantry cabinetry" loading="lazy" />
           <figcaption class="gallery-caption">Kitchen (12.3 × 10.2 ft)</figcaption>
         </figure>
         <figure class="gallery-card">
-          <img src="images/05-bedroom1.jpg" alt="Primary bedroom" loading="lazy" />
+          <img src="images/09-kitchen-sink.jpg" alt="Kitchen double sink, window, dishwasher, and electric range" loading="lazy" />
+          <figcaption class="gallery-caption">Kitchen Workspace &amp; Appliances</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="images/10-primary-bedroom.jpg" alt="Primary bedroom with large window and ample floor space" loading="lazy" />
           <figcaption class="gallery-caption">Primary Bedroom (10.8 × 12.7 ft)</figcaption>
         </figure>
         <figure class="gallery-card">
-          <img src="images/06-bedroom2.jpg" alt="Second bedroom" loading="lazy" />
+          <img src="images/11-primary-bedroom-closet.jpg" alt="Primary bedroom showing full double closet" loading="lazy" />
+          <figcaption class="gallery-caption">Primary Bedroom &amp; Closet</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="images/12-bedroom-2.jpg" alt="Second bedroom with bright window" loading="lazy" />
           <figcaption class="gallery-caption">Bedroom 2 (9.3 × 12.7 ft)</figcaption>
         </figure>
         <figure class="gallery-card">
-          <img src="images/07-bedroom3.jpg" alt="Third bedroom or home office" loading="lazy" />
-          <figcaption class="gallery-caption">Bedroom 3 (9.5 × 10.2 ft)</figcaption>
+          <img src="images/13-bedroom-2-closet.jpg" alt="Second bedroom showing double closet" loading="lazy" />
+          <figcaption class="gallery-caption">Bedroom 2 &amp; Closet</figcaption>
         </figure>
         <figure class="gallery-card">
-          <img src="images/08-bathroom.jpg" alt="Full bathroom" loading="lazy" />
-          <figcaption class="gallery-caption">Bathroom (7 × 10.2 ft)</figcaption>
+          <img src="images/14-bedroom-3.jpg" alt="Third bedroom or dedicated home office" loading="lazy" />
+          <figcaption class="gallery-caption">Bedroom 3 / Office (9.5 × 10.2 ft)</figcaption>
         </figure>
         <figure class="gallery-card">
-          <img src="images/09-backyard.jpg" alt="Shared fenced backyard at 46 Gearin Street" loading="lazy" />
+          <img src="images/15-bathroom.jpg" alt="Full bathroom with vanity, mirror, and glass shower" loading="lazy" />
+          <figcaption class="gallery-caption">Full Bathroom (7 × 10.2 ft)</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="images/16-bathroom-shower.jpg" alt="Glass-enclosed shower and built-in linen storage" loading="lazy" />
+          <figcaption class="gallery-caption">Full Bathroom — Shower &amp; Storage</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="images/17-side-yard-gate.jpg" alt="Gated side yard walkway leading to the fenced backyard" loading="lazy" />
+          <figcaption class="gallery-caption">Gated Side Yard Access</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="images/18-backyard-west.jpg" alt="Spacious fenced backyard with mature shade tree and privacy hedges" loading="lazy" />
           <figcaption class="gallery-caption">Shared Fenced Backyard</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="images/19-backyard-east.jpg" alt="Rear view of the backyard, hedges, and outdoor space" loading="lazy" />
+          <figcaption class="gallery-caption">Backyard — Alternate Angle</figcaption>
         </figure>
       </div>
     </section>
@@ -774,20 +966,20 @@
               <p><strong>$2,150 / month</strong> on a standard 12-month Ontario Residential Tenancy Agreement. Long-term renewals are warmly welcomed.</p>
             </div>
             <div class="term-block">
-              <h3>Utilities (2/3 of utilities)</h3>
-              <p>Utilities are set at <strong>2/3 of the total utilities</strong> (covering hydro, natural gas, high speed internet, and water).</p>
+              <h3>Utilities (2/3 Share Included in Split)</h3>
+              <p>Utilities are set at <strong>2/3 of the total household utilities</strong>—conveniently covering hydro, natural gas, high-speed internet, and water.</p>
             </div>
             <div class="term-block">
               <h3>Dedicated In-Unit Laundry</h3>
-              <p>Includes your own private washer and dryer exclusively for your household.</p>
+              <p>Includes your own private washer and dryer exclusively for your household—never shared with the basement unit.</p>
             </div>
             <div class="term-block">
-              <h3>Shared Fenced Backyard</h3>
-              <p>Enjoy access to the spacious, fenced backyard shared with the basement’s occupants, alongside private driveway and carport parking.</p>
+              <h3>Shared Fenced Backyard &amp; Carport</h3>
+              <p>Enjoy access to the spacious, fenced backyard shared with the basement’s occupants, alongside private driveway and covered carport parking.</p>
             </div>
             <div class="term-block">
               <h3>Separate Rented Basement</h3>
-              <p>The basement is rented out separately, maintaining clear household boundaries and quiet enjoyment in a family-friendly setting.</p>
+              <p>The basement is rented out separately with its own entrance, maintaining clear household boundaries and quiet enjoyment.</p>
             </div>
             <div class="term-block">
               <h3>Smoke-Free Environment</h3>
@@ -798,17 +990,97 @@
       </div>
     </section>
 
+    <!-- Common Tenant Questions (FAQ) -->
+    <section id="faq" class="section">
+      <div class="grid">
+        <div class="sec-head">
+          <div class="label" style="margin-bottom: 10px;">Tenant FAQ</div>
+          <h2>Common Questions Answered</h2>
+        </div>
+        <div class="sec-body">
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>How does the 2/3 utility split work, and is high-speed internet included in that?</summary>
+              <p>Yes—high-speed internet is bundled right alongside hydro, natural gas, and water, and your household pays a flat 2/3 share of the combined monthly bills. We provide copies of the monthly utility statements for full transparency.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Is the basement completely separate from the 3-bedroom residence?</summary>
+              <p>Yes. The basement is rented out independently with its own separate entrance and separate laundry. Your 3-bedroom residence has its own private front/carport entrance, full kitchen, bathroom, and dedicated washer and dryer.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How is parking arranged between the upper residence and the basement?</summary>
+              <p>Your residence includes dedicated use of the covered carport and primary driveway space, easily accommodating two vehicles without shuffling cars.</p>
+            </details>
+            <details class="faq-item">
+              <summary>We are relocating to CFB Trenton from out of town—can we do a live video tour?</summary>
+              <p>Absolutely. We regularly work with Canadian Armed Forces members and healthcare professionals relocating to Quinte West. You can book a live FaceTime, WhatsApp, or Zoom walkthrough using the scheduler below.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What is the pet policy?</summary>
+              <p>Please let us know about any pets (type, size, and number) in your pre-screen or viewing email so we can confirm suitability alongside the shared backyard and neighboring basement tenant.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What documents are required if we decide to apply after viewing?</summary>
+              <p>Nothing sensitive is needed just to view the home. If you love the property and choose to submit a formal application, we use SingleKey for standard Ontario verification: photo ID, proof of income (pay stubs, employment letter, or CAF posting message), credit report, and landlord references.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Pre-Qualify & Schedule a Viewing -->
     <section id="viewing" class="section">
       <div class="grid">
         <div class="sec-head">
           <div class="label label-accent" style="margin-bottom: 10px;">Next Steps</div>
-          <h2>Schedule a Viewing via Email</h2>
+          <h2>Pre-Screen &amp; Schedule Your Viewing</h2>
         </div>
         <div class="sec-body">
-          <p style="font-size: 1.0625rem; margin-bottom: 32px;">
-            Interested in making 46 Gearin Street your next home? Email us at <a href="mailto:46gearinstreet@gmail.com" style="text-decoration: underline;">46gearinstreet@gmail.com</a> to with your preferred days and times to arrange an in-person tour or live video walkthrough that fits your schedule.
+          <p style="font-size: 1.0625rem; margin-bottom: 28px;">
+            Ready to see <strong>46 Gearin Street</strong>? Complete our quick 2-minute pre-screen or pick a viewing time directly—in-person tours and live video walkthroughs are both available.
           </p>
+
+          <div class="steps-grid">
+            <div class="step-box">
+              <div class="step-tag">Step 1 · 2 Minutes</div>
+              <h3>Quick Pre-Screen</h3>
+              <p>Share your target move-in date, household size, and employment or posting details via SingleKey (or by email).</p>
+            </div>
+            <div class="step-box">
+              <div class="step-tag">Step 2 · In-Person or Video</div>
+              <h3>Private Walkthrough</h3>
+              <p>Choose an in-person tour slot or request a live video walkthrough if you are relocating to Trenton from out of area.</p>
+            </div>
+            <div class="step-box">
+              <div class="step-tag">Step 3 · Digital Lease</div>
+              <h3>Formal Application</h3>
+              <p>If it feels like home, submit your formal application for standard verification and Ontario Standard Lease e-signing.</p>
+            </div>
+          </div>
+
+          <div class="cta-group">
+            <a class="btn btn-primary" href="https://l.singlekey.com/81da24e8" target="_blank" rel="noopener">Start 2-Minute Pre-Screen</a>
+            <a class="btn btn-secondary" href="https://calendly.com/46gearinstreet/30min" target="_blank" rel="noopener">Book a Viewing Slot</a>
+            <a class="btn btn-secondary" href="mailto:46gearinstreet@gmail.com?subject=Viewing%20Request%20%E2%80%94%2046%20Gearin%20Street&body=Hi%2C%20I%27d%20like%20to%20schedule%20a%20viewing%20for%2046%20Gearin%20Street.%0A%0A1.%20Full%20Name(s)%3A%20%0A2.%20Target%20Move-In%20Date%3A%20%0A3.%20Number%20of%20Occupants%20%26%20Any%20Pets%3A%20%0A4.%20Employer%20%2F%20Posting%20Status%3A%20%0A5.%20Preferred%20Viewing%20Days%2FTimes%20(In-Person%20or%20Video)%3A%20">Email Viewing Request</a>
+          </div>
+
+          <div class="checklist-card">
+            <h3>Prefer to Email? Include These 5 Quick Details</h3>
+            <p style="font-size: 0.9375rem; color: var(--muted);">
+              To help us confirm your tour right away, send a quick note to <a href="mailto:46gearinstreet@gmail.com" style="text-decoration: underline; color: var(--fg); font-weight: 600;">46gearinstreet@gmail.com</a> with:
+            </p>
+            <ul>
+              <li><strong>Full name(s)</strong> of adult applicants</li>
+              <li><strong>Target move-in date</strong> (available January 1st, 2027)</li>
+              <li><strong>Total number of occupants</strong> and whether you have any pets</li>
+              <li><strong>Current occupation / employer</strong> (or CFB Trenton posting status)</li>
+              <li><strong>Preferred days/times</strong> and whether you prefer an in-person or live video tour</li>
+            </ul>
+            <a class="btn btn-secondary" href="mailto:46gearinstreet@gmail.com?subject=Viewing%20Request%20%E2%80%94%2046%20Gearin%20Street&body=Hi%2C%20I%27d%20like%20to%20schedule%20a%20viewing%20for%2046%20Gearin%20Street.%0A%0A1.%20Full%20Name(s)%3A%20%0A2.%20Target%20Move-In%20Date%3A%20%0A3.%20Number%20of%20Occupants%20%26%20Any%20Pets%3A%20%0A4.%20Employer%20%2F%20Posting%20Status%3A%20%0A5.%20Preferred%20Viewing%20Days%2FTimes%20(In-Person%20or%20Video)%3A%20">Open Pre-Filled Email</a>
+          </div>
+
+          <div class="trust-note">
+            <strong>Peace of Mind:</strong> The initial pre-screen is completely free and takes under two minutes. We never ask for your SIN, bank details, or a credit check just to view the property—formal verification is only requested if you decide to apply after your tour.
           </div>
         </div>
       </div>
@@ -817,13 +1089,26 @@
 
   <footer>
     <div>
-      <strong>46 Gearin Street</strong><br />
-      Trenton (Quinte West), Ontario
+      <strong>46 Gearin Street — 3-Bedroom Residence</strong><br />
+      Trenton (Quinte West), Ontario · Available January 1st, 2027
     </div>
     <div>
       Viewings &amp; Inquiries: <a href="mailto:46gearinstreet@gmail.com" style="text-decoration: underline;">46gearinstreet@gmail.com</a>
     </div>
   </footer>
+
+  <!-- Persistent Bottom Lead Capture Bar -->
+  <div class="sticky-bar" role="region" aria-label="Quick Viewing Actions">
+    <div class="sticky-inner">
+      <div class="sticky-meta">
+        46 Gearin St · $2,150/mo + 2/3 Utilities <span>· Available Jan 1, 2027</span>
+      </div>
+      <div class="sticky-actions">
+        <a class="btn btn-primary" href="https://l.singlekey.com/81da24e8" target="_blank" rel="noopener">Pre-Screen (2 Min)</a>
+        <a class="btn btn-secondary" href="https://calendly.com/46gearinstreet/30min" target="_blank" rel="noopener">Book Viewing</a>
+      </div>
+    </div>
+  </div>
 
 </body>
 </html>
