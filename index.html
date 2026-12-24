@@ -642,6 +642,39 @@
         text-align: center;
       }
     }
+    /* Matches standard text input styling with a custom dropdown arrow */
+.viewing-form .income-select {
+  width: 100%;
+  padding: 10px 36px 10px 12px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #1f2937;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  cursor: pointer;
+  
+  /* Removes default browser arrow */
+  -webkit-appearance: none;
+  appearance: none;
+  
+  /* Adds clean custom chevron */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' fill='none' viewBox='0 0 24 24' stroke='%236b7280'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+}
+
+.viewing-form .income-select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Mutes the placeholder option color until a selection is made */
+.viewing-form .income-select:invalid {
+  color: #6b7280;
+}
   </style>
 </head>
 <body>
@@ -667,7 +700,7 @@
       <div class="hero-left">
         <div>
           <div class="label label-accent" style="margin-bottom: 14px;">Available January 2027 · Trenton, Ontario</div>
-          <h1>Quiet 3-Bedroom Residence;5 Minutes to CFB Trenton &amp; Hospital</h1>
+          <h1>Quiet 3-Bedroom Residence - just 5 Minutes to CFB Trenton &amp; Hospital</h1>
           <p class="hero-sub">
             A well-maintained, low-maintenance home on a tree-lined street. Private in-unit laundry,
             two parking spaces - designed for comfortable,
@@ -1013,11 +1046,11 @@
     <div class="grid">
       <div class="sec-head">
         <div class="label label-accent" style="margin-bottom: 10px;">Next Steps</div>
-        <h2>Pre-Screen First, Then View</h2>
+        <h2>Introduce Yourself First, Then View</h2>
       </div>
       <div class="sec-body">
         <p style="font-size: 1.0625rem; margin-bottom: 28px;">
-          Please complete the free <strong>SingleKey pre-screen</strong> before viewing times are
+          Please complete the short, two-minute <strong>pre-screen questionnaire</strong> before viewing times are
           coordinated. We use it to confirm fit before scheduling, so your time is respected. Once
           reviewed, we will reach out to arrange an in-person tour or live video walkthrough.
         </p>
@@ -1040,7 +1073,7 @@
           </div>
           <div class="step-box">
             <div class="step-tag">Step 4 · Lease</div>
-            <h3>Formal LeasevApplication</h3>
+            <h3>Formal Lease Application</h3>
             <p>We all sign the 1-year Ontario Standard Lease signing if it's the right fit.</p>
           </div>
         </div>
@@ -1051,7 +1084,7 @@
         </div>
 
         <div class="trust-note">
-          <strong>Peace of Mind:</strong> The SingleKey pre-screen is free and takes under two minutes.
+          <strong>Peace of Mind:</strong> The pre-screen questionnaire is free and takes under two minutes.
           Full verification is only requested if you decide to formally apply after viewing. Your
           information is used only to assess your application and is not shared.
         </div>
@@ -1059,19 +1092,27 @@
         <!-- Request a Viewing form (Formspree) -->
         <h3 style="margin-top: 48px; margin-bottom: 8px;">Request a Viewing</h3>
         <p style="color: var(--muted); font-size: 0.9375rem; margin-bottom: 8px;">
-          Prefer to start with a quick message? Send your details and we will reply within one business day.
-          Please note: viewings are scheduled after the free SingleKey pre-screen is reviewed.
+          Prefer to answer the pre-screening questions via email instead? Complete the details below and we will reply within one business day.
+          Please note: viewings are scheduled after the pre-screening answers are reviewed.
         </p>
 
         
         <form class="viewing-form" action="https://formspree.io/f/xwlbwvog" method="POST">
           <div class="field">
-            <label for="name">Full Name *</label>
+            <label for="name">Full Legal Name *</label>
             <input type="text" id="name" name="name" required autocomplete="name" />
           </div>
           <div class="field">
             <label for="email">Email *</label>
             <input type="email" id="email" name="email" required autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="address">Current address</label>
+            <input type="text" id="address" name="address" placeholder="Current address" />
+          </div>
+          <div class="field">
+            <label for="why-move">Reason for moving</label>
+            <input type="text" id="reason" name="reason" placeholder="Lease is up" />
           </div>
           <div class="field">
             <label for="movein">Target Move-In Date</label>
@@ -1081,12 +1122,21 @@
             <label for="household">Household Size</label>
             <input type="text" id="household" name="household" placeholder="e.g., 2 adults" />
           </div>
-           <div class="field">
-            <label for="income">Total Household Income</label>
-            <input type="text" id="Totak Income" name="income" placeholder="e.g., $80k - $100k" />
-          </div>
           <div class="field">
-            <label for="credit">Credit Score of primary applicant (approx.)</label>
+  <label for="income">Total Household Income</label>
+  <select id="income" name="income" class="income-select">
+    <option value="" disabled selected>Select an income range</option>
+    <option value="under-50k">Under $50,000</option>
+    <option value="50k-80k">$50,000 – $80,000</option>
+    <option value="80k-100k">$80,000 – $100,000</option>
+    <option value="100k-150k">$100,000 – $150,000</option>
+    <option value="100k-150k">$150,000 – $200,000</option>
+    <option value="100k-150k">$200,000 – $250,000</option>
+       <option value="150k-plus">$250,000+</option>
+  </select>
+</div>
+          <div class="field">
+            <label for="credit">Credit Score of Primary Applicant (approx.)</label>
             <input type="text" id="Credit" name="credit" placeholder="e.g., 500" />
           </div>
           <div class="field full">
