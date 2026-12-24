@@ -641,6 +641,59 @@
         width: 100%;
         text-align: center;
       }
+      .viewing-form .address-wrapper {
+  position: relative;
+}
+
+.viewing-form .suggestions-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-height: 220px;
+  overflow-y: auto;
+  display: none;
+}
+
+.viewing-form .suggestions-list.active {
+  display: block;
+}
+
+.viewing-form .suggestions-list li {
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  color: #1f2937;
+  cursor: pointer;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.viewing-form .suggestions-list li:last-child {
+  border-bottom: none;
+}
+
+.viewing-form .suggestions-list li:hover {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+}
+
+.viewing-form .error-msg {
+  display: none;
+  color: #dc2626;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.viewing-form .error-msg.visible {
+  display: block;
+}
     }
     /* Matches standard text input styling with a custom dropdown arrow */
 .viewing-form .income-select {
@@ -1074,29 +1127,25 @@
           <div class="step-box">
             <div class="step-tag">Step 4 · Lease</div>
             <h3>Formal Lease Application</h3>
-            <p>We all sign the 1-year Ontario Standard Lease signing if it's the right fit.</p>
+            <p>The 1-year Ontario Standard Lease is signed if it's the right fit for all parties.</p>
           </div>
         </div>
 
-        <div class="cta-group">
-          <a class="btn btn-primary" href="https://l.singlekey.com/40d478f6" target="_blank" rel="noopener">Start Free Pre-Screen</a>
-          <a class="btn btn-secondary" href="mailto:46gearinstreet@gmail.com?subject=Viewing%20Request%20%E2%80%94%2046%20Gearin%20Street">Email a Question</a>
-        </div>
+       
 
         <div class="trust-note">
-          <strong>Peace of Mind:</strong> The pre-screen questionnaire is free and takes under two minutes.
+          <strong>Peace of Mind:</strong> The pre-screen questionnaire takes under two minutes. You can use the platform (red button) or use the form below. Both have the same questions.
           Full verification is only requested if you decide to formally apply after viewing. Your
           information is used only to assess your application and is not shared.
         </div>
+         <div class="cta-group">
+          <a class="btn btn-primary" href="https://l.singlekey.com/40d478f6" target="_blank" rel="noopener">Start Free Pre-Screen</a>
+          </div>
+        Please note: viewings are scheduled after the pre-screening answers are reviewed.
 
         <!-- Request a Viewing form (Formspree) -->
-        <h3 style="margin-top: 48px; margin-bottom: 8px;">Request a Viewing</h3>
-        <p style="color: var(--muted); font-size: 0.9375rem; margin-bottom: 8px;">
-          Prefer to answer the pre-screening questions via email instead? Complete the details below and we will reply within one business day.
-          Please note: viewings are scheduled after the pre-screening answers are reviewed.
-        </p>
-
-        
+        <h3 style="margin-top: 48px; margin-bottom: 8px;">Submit your pre-screen/h3>
+     
         <form class="viewing-form" action="https://formspree.io/f/xwlbwvog" method="POST">
           <div class="field">
             <label for="name">Full Legal Name *</label>
@@ -1106,13 +1155,24 @@
             <label for="email">Email *</label>
             <input type="email" id="email" name="email" required autocomplete="email" />
           </div>
+          
+  <label for="address">Current Address *</label>
+  <input 
+    type="text" 
+    id="address" 
+    name="address" 
+    placeholder="Start typing your address..." 
+    autocomplete="off" 
+    required 
+  />
+  <!-- Hidden field tracks whether a real address was clicked -->
+  <input type="hidden" id="address-verified" value="false" />
+  <ul id="address-suggestions" class="suggestions-list"></ul>
+  <small id="address-error" class="error-msg">Please write your real address.</small>
+</div>
           <div class="field">
-            <label for="address">Current address</label>
-            <input type="text" id="address" name="address" placeholder="Current address" />
-          </div>
-          <div class="field">
-            <label for="why-move">Reason for moving</label>
-            <input type="text" id="reason" name="reason" placeholder="Lease is up" />
+            <label for="reason">Reason for moving</label>
+            <input type="text" id="reason" name="reason" required autocomplete="reason" />
           </div>
           <div class="field">
             <label for="movein">Target Move-In Date</label>
