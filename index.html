@@ -289,32 +289,17 @@
       </div>
       <div class="cta-group"><a class="btn btn-primary" href="https://l.singlekey.com/40d478f6" target="_blank" rel="noopener noreferrer">SingleKey Pre-Screen</a></div>
 
-      
-      <form class="viewing-form" action="https://formspree.io/f/xwlbwvog" method="POST">
+   
+       <form class="viewing-form" action="https://formspree.io/f/xwlbwvog" method="POST">
         <div class="field"><label for="name">Full Legal Name *</label><input type="text" id="name" name="name" required autocomplete="name"></div>
         <div class="field"><label for="email">Email *</label><input type="email" id="email" name="email" required autocomplete="email"></div>
-        <div class="field"><label for="address">Current Address *</label><input type="text" id="address" name="address" required autocomplete="street-address"></div>
         <div class="field"><label for="movein">Anticipated move-in date *</label><input type="text" id="movein" name="move_in_date" placeholder="e.g. January 2027" required></div>
-        <div class="field"><label for="household">Number of intended occupants *</label><input type="number" id="household" name="number_of_occupants" min="1" max="20" inputmode="numeric" required></div>
-        <div class="field"><label for="adults">Total adults *</label><input type="number" id="adults" name="total_adults" min="0" max="20" inputmode="numeric" required></div>
-        <div class="field"><label for="dependents">Total children or dependents *</label><input type="number" id="dependents" name="total_children_or_dependents" min="0" max="20" inputmode="numeric" required></div>
-        <div class="field"><label for="reason">Reason for leaving *</label><input type="text" id="reason" name="reason_for_leaving" required></div>
-        <div class="field"><label for="employment">Employment status *</label><input type="text" id="employment" name="employment_status" required></div>
-        <div class="field">
-          <label for="primary-income">Primary applicant's Household Income *</label>
-          <select id="primary-income" name="primary_applicant_household_income" required>
-            <option value="" disabled selected>Select an income range</option>
-            <option value="under-50k">Under $50,000</option>
-            <option value="50k-80k">$50,000 – $80,000</option>
-            <option value="80k-100k">$80,000 – $100,000</option>
-            <option value="100k-150k">$100,000 – $150,000</option>
-            <option value="150k-200k">$150,000 – $200,000</option>
-            <option value="200k-250k">$200,000 – $250,000</option>
-            <option value="250k-plus">$250,000+</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="income">Total Household Income *</label>
+        <div class="field"><label for="employment">Employment status *</label><input type="text" id="employment" name="employment_status" placeholder="e.g. Full-time, CAF, self-employed" required></div>
+        <div class="field"><label for="adults">Adults *</label><input type="number" id="adults" name="total_adults" min="1" max="20" inputmode="numeric" required></div>
+        <div class="field"><label for="dependents">Children or dependents *</label><input type="number" id="dependents" name="total_children_or_dependents" min="0" max="20" inputmode="numeric" required></div>
+        <div class="field full">
+          <label for="income">Total Annual Household Income (before tax) *</label>
+          <p style="font-size:.8125rem;color:var(--muted);margin-bottom:2px">Use your regular annual salary or income before taxes/deductions, combined for all adult applicants (18+) who will be listed on the lease.</p>
           <select id="income" name="income" required>
             <option value="" disabled selected>Select an income range</option>
             <option value="under-50k">Under $50,000</option>
@@ -326,10 +311,25 @@
             <option value="250k-plus">$250,000+</option>
           </select>
         </div>
-        <div class="field"><label for="credit">Credit Score of Primary Applicant (approx.) *</label><input type="text" id="credit" name="credit" placeholder="e.g. 700" required></div>
         <div class="field">
-          <label for="credit-consent">Will you consent to a credit check? *</label>
+          <label for="credit-consent">Consent to a credit check? *</label>
           <select id="credit-consent" name="consent_credit_check" required>
+            <option value="" disabled selected>Please select</option>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="funds-available">First &amp; last month's rent ready? *</label>
+          <select id="funds-available" name="first_and_last_available" required>
+            <option value="" disabled selected>Please select</option>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="notice-given">Given notice to current landlord? *</label>
+          <select id="notice-given" name="notice_given_to_landlord" required>
             <option value="" disabled selected>Please select</option>
             <option value="yes">Yes</option>
             <option value="no">No</option>
@@ -343,7 +343,7 @@
             <option value="no">No</option>
           </select>
         </div>
-        <div class="field">
+        <div class="field full">
           <label for="evicted">Have you ever been evicted? *</label>
           <select id="evicted" name="ever_evicted" required>
             <option value="" disabled selected>Please select</option>
@@ -351,31 +351,14 @@
             <option value="no">No</option>
           </select>
         </div>
-        <div class="field">
-          <label for="funds-available">Do you have first months rent and deposit available? *</label>
-          <select id="funds-available" name="first_and_last_available" required>
-            <option value="" disabled selected>Please select</option>
-            <option value="yes">Yes</option>
-            <option value="no">No</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="notice-given">Have you given notice to your current landlord? *</label>
-          <select id="notice-given" name="notice_given_to_landlord" required>
-            <option value="" disabled selected>Please select</option>
-            <option value="yes">Yes</option>
-            <option value="no">No</option>
-          </select>
-        </div>
-        <div class="field full"><label for="message">Questions or additional information (optional)</label><textarea id="message" name="message" placeholder="Tell us what you would like to know about the home or arrange a viewing."></textarea></div>
+        <div class="field full"><label for="message">Questions or viewing notes (optional)</label><textarea id="message" name="message" placeholder="Reason for moving, preferred viewing times, or any questions about the home."></textarea></div>
         <div class="hp-field" aria-hidden="true"><label for="company">Leave this field empty</label><input type="text" id="company" name="_gotcha" tabindex="-1" autocomplete="off"></div>
-        <div class="checkbox-row"><input type="checkbox" id="privacy-ack" name="privacy_acknowledged" value="yes" required><label for="privacy-ack">I have read the privacy note below and consent to the information in this form being used to respond to my rental inquiry.</label></div>
+        <div class="checkbox-row"><input type="checkbox" id="accuracy-ack" name="information_accurate" value="yes" required><label for="accuracy-ack">I confirm that the information provided is accurate and complete to the best of my knowledge, and I understand that income, employment, and credit details will be verified during formal screening.</label></div>
+        <div class="checkbox-row"><input type="checkbox" id="privacy-ack" name="privacy_acknowledged" value="yes" required><label for="privacy-ack">I consent to Formspree and the property owners processing this inquiry under the privacy note below.</label></div>
         <div class="full"><button type="submit" class="btn btn-primary">Send Inquiry</button></div>
-        <p class="form-note"><strong>Privacy:</strong> The information submitted through this form will be received and processed by Formspree as the form service provider and made available to the property owners so they can respond to your inquiry. It will not be used for unrelated marketing. Please do not include sensitive information such as a Social Insurance Number, banking details or identity documents in this form. You may contact the owners to ask about access to or correction of information you have provided.</p>
-  </form>
-    </div>
-  </div>
-</section>
+        <p class="form-note"><strong>Privacy:</strong> Submitted via Formspree so the owners can respond; not used for unrelated marketing. Do not include a SIN, banking details, or ID documents. Contact the owners to request access or corrections. Materially inaccurate statements may result in an inquiry or application not proceeding.</p>
+      </form>
+
 
 
 
